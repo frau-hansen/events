@@ -9,6 +9,7 @@
 <bookingLink><I18n><de><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43199]]></de></I18n></bookingLink>
 <categories><Category id="47"/></categories>
 <criteria><Criterion id="205"/></criteria>
+<pricing><absolutePrice>89.90</absolutePrice><freeOfCharge>false</freeOfCharge></pricing>
 <eventDates>
 <SpecificEventDate><date>2026-12-29</date><startTime>18:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43199]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
 <SpecificEventDate><date>2026-12-30</date><startTime>15:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43200]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
@@ -44,6 +45,7 @@
 <bookingLink><I18n><de><![CDATA[https://www.frauhansen.de/jesin-marble-cloud-tray-workshop-frau-hansen_45649_43299]]></de></I18n></bookingLink>
 <categories><Category id="47"/></categories>
 <criteria><Criterion id="205"/></criteria>
+<pricing><absolutePrice>79.90</absolutePrice><freeOfCharge>false</freeOfCharge></pricing>
 <eventDates>
 <SpecificEventDate><date>2027-01-06</date><startTime>18:00</startTime><duration>120</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-marble-cloud-tray-workshop-frau-hansen_45649_43299]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
 <SpecificEventDate><date>2027-01-07</date><startTime>18:00</startTime><duration>120</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-marble-cloud-tray-workshop-frau-hansen_45649_43300]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
