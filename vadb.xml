@@ -11,7 +11,6 @@
 <criteria><Criterion id="205"/></criteria>
 <pricing><absolutePrice>89.90</absolutePrice><freeOfCharge>false</freeOfCharge></pricing>
 <eventDates>
-<SpecificEventDate><date>2026-12-28</date><startTime>18:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43198]]></bookingLink><cancelled>false</cancelled><soldout>true</soldout></SpecificEventDate>
 <SpecificEventDate><date>2026-12-29</date><startTime>18:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43199]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
 <SpecificEventDate><date>2026-12-30</date><startTime>15:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43200]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
 <SpecificEventDate><date>2027-01-02</date><startTime>15:00</startTime><duration>150</duration><bookingLink><![CDATA[https://www.frauhansen.de/jesin-color-blocking-marble-bowl-workshop-frau-hansen_45641_43282]]></bookingLink><cancelled>false</cancelled><soldout>false</soldout></SpecificEventDate>
